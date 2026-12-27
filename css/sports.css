@@ -1,0 +1,246 @@
+/* Estilos que solo usa la página de deportes (sports.html) */
+
+/* Lista de saltos rápidos para bajar directo a cada deporte */
+.quick-nav {
+    display: flex;
+    flex-direction: column;
+    border-top: 1px solid var(--line);
+
+    a {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding-block: 1rem;
+        border-bottom: 1px solid var(--line);
+        color: var(--text);
+        text-decoration: none;
+        font-family: var(--font-display);
+        font-size: 1.4rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: .06rem;
+        transition: color .25s ease, padding-left .25s ease, border-color .25s ease;
+
+        span {
+            color: var(--lime);
+            font-size: 1rem;
+            margin-right: .6rem;
+        }
+
+        &:hover,
+        &:focus-visible {
+            color: var(--lime);
+            padding-left: .5rem;
+            border-color: var(--lime);
+        }
+    }
+}
+
+/* Foto grande a la izquierda y texto explicativo a la derecha */
+.discipline-intro {
+    display: grid;
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr);
+    gap: clamp(1.5rem, 3.5vw, 3rem);
+    align-items: stretch;
+    margin-bottom: 2rem;
+
+    .discipline-intro__media {
+        border-radius: var(--radius);
+        overflow: hidden;
+        border: 1px solid var(--line);
+        aspect-ratio: 16 / 10;
+
+        img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+    }
+
+    .discipline-intro__copy {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        gap: 1.25rem;
+        padding: 1.6rem;
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+
+        h3 {
+            font-family: var(--font-display);
+            font-size: 1.45rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            color: var(--lime);
+            margin-bottom: .3rem;
+        }
+
+        p {
+            font-size: .85rem;
+            color: var(--note);
+        }
+    }
+
+    @media (max-width: 860px) {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+/* Galería tipo mosaico con una foto grande y cuatro pequeñas al lado */
+.gallery-block {
+    margin-top: 2rem;
+
+    .gallery-block__title {
+        font-family: var(--font-display);
+        font-size: clamp(1.6rem, 1.2rem + 1.2vw, 2.2rem);
+        font-weight: 800;
+        text-transform: uppercase;
+        margin-bottom: 1rem;
+    }
+}
+
+.gallery-mosaic {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-rows: 220px 220px;
+    grid-template-areas:
+        "feat feat a b"
+        "feat feat c d";
+    gap: .85rem;
+
+    figure {
+        position: relative;
+        overflow: hidden;
+        border-radius: var(--radius);
+        border: 1px solid var(--line);
+        background: var(--surface);
+
+        &:nth-child(1) {
+            grid-area: feat;
+        }
+
+        &:nth-child(2) {
+            grid-area: a;
+        }
+
+        &:nth-child(3) {
+            grid-area: b;
+        }
+
+        &:nth-child(4) {
+            grid-area: c;
+        }
+
+        &:nth-child(5) {
+            grid-area: d;
+        }
+
+        img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform .5s ease;
+        }
+
+        figcaption {
+            position: absolute;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            padding: .7rem .9rem;
+            font-size: .72rem;
+            font-weight: 600;
+            color: var(--text);
+            background: linear-gradient(180deg, transparent 0%, rgba(16, 18, 20, .88) 100%);
+            opacity: 0;
+            transform: translateY(6px);
+            transition: opacity .35s ease, transform .35s ease;
+        }
+
+        &:hover,
+        &:focus-visible {
+            img {
+                transform: scale(1.07);
+            }
+
+            figcaption {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    }
+
+    @media (max-width: 900px) {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-rows: 260px 180px 180px;
+        grid-template-areas:
+            "feat feat"
+            "a b"
+            "c d";
+    }
+
+    @media (max-width: 560px) {
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-rows: auto;
+        grid-template-areas:
+            "feat"
+            "a"
+            "b"
+            "c"
+            "d";
+
+        figure {
+            aspect-ratio: 4 / 3;
+        }
+    }
+}
+
+/* Tarjetas pequeñas con los deportistas de cada disciplina */
+.athletes-row {
+    margin-top: 2rem;
+
+    .athletes-row__label {
+        font-size: .7rem;
+        font-weight: 700;
+        letter-spacing: .14rem;
+        text-transform: uppercase;
+        color: var(--muted);
+        margin-bottom: .9rem;
+    }
+}
+
+.athlete-chip {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 1.25rem;
+    display: flex;
+    flex-direction: column;
+    gap: .35rem;
+    transition: border-color .25s ease;
+
+    .athlete-chip__country {
+        font-size: .65rem;
+        font-weight: 700;
+        letter-spacing: .12rem;
+        text-transform: uppercase;
+        color: var(--lime);
+    }
+
+    h4 {
+        font-family: var(--font-display);
+        font-size: 1.45rem;
+        font-weight: 800;
+        text-transform: uppercase;
+    }
+
+    p {
+        font-size: .8rem;
+        color: var(--muted);
+    }
+
+    &:hover {
+        border-color: var(--lime);
+    }
+}

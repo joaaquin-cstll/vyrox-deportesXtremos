@@ -1,0 +1,407 @@
+/* Solo para la página de inicio (index.html) */
+
+/* La portada ocupa toda la pantalla menos lo que mide el menú de arriba */
+.hero--home {
+    min-height: calc(100vh - 4.7rem);
+    min-height: calc(100svh - 4.7rem);
+    display: flex;
+    align-items: center;
+    padding-block: clamp(3rem, 6vw, 5rem);
+    background: var(--bg);
+
+    .hero__bg {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center 35%;
+        opacity: 1;
+    }
+
+    &::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        /* Oscurece solo la izquierda para que se lea bien el texto y deja brillante la foto a la derecha */
+        background:
+            linear-gradient(90deg, rgba(16, 18, 20, .82) 0%, rgba(16, 18, 20, .55) 38%, rgba(16, 18, 20, .1) 68%, rgba(16, 18, 20, 0) 100%),
+            linear-gradient(180deg, rgba(16, 18, 20, 0) 70%, rgba(16, 18, 20, .75) 100%);
+        pointer-events: none;
+    }
+
+    .container {
+        position: relative;
+        z-index: 2;
+    }
+}
+
+/* El título se dibuja primero con el borde y luego se rellena de color */
+.hero__title--animated {
+    width: 100%;
+    line-height: 1;
+}
+
+.hero__title-svg {
+    display: block;
+    width: min(100%, 44rem);
+    height: auto;
+    overflow: visible;
+}
+
+.hero__svg-text {
+    fill: transparent;
+    stroke: var(--text);
+    stroke-width: 3.2;
+    stroke-linejoin: round;
+    stroke-dasharray: 800;
+    stroke-dashoffset: 800;
+    paint-order: stroke fill;
+
+    font-family: var(--font-display);
+    font-size: 132px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+
+    animation: anime-text 1.6s ease-in-out 1 forwards;
+}
+
+.hero__svg-text--accent {
+    stroke: var(--lime);
+    animation-name: anime-text-lime;
+    animation-delay: .2s;
+}
+
+@keyframes anime-text {
+    0% {
+        stroke-dashoffset: 800;
+        fill: transparent;
+    }
+
+    45% {
+        stroke-dashoffset: 0;
+        fill: transparent;
+    }
+
+    100% {
+        stroke-dashoffset: 0;
+        fill: var(--text);
+    }
+}
+
+@keyframes anime-text-lime {
+    0% {
+        stroke-dashoffset: 800;
+        fill: transparent;
+    }
+
+    45% {
+        stroke-dashoffset: 0;
+        fill: transparent;
+    }
+
+    100% {
+        stroke-dashoffset: 0;
+        fill: var(--lime);
+    }
+}
+
+/* Bloque de bienvenida debajo de la portada: título a la izquierda y texto a la derecha */
+.welcome-intro {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: clamp(1.5rem, 4vw, 4.5rem);
+    align-items: start;
+    padding-bottom: clamp(2rem, 4vw, 3rem);
+    margin-bottom: clamp(2rem, 4vw, 3rem);
+    border-bottom: 1px solid var(--line);
+
+    .welcome-intro__title {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: .85rem;
+
+        .section-title {
+            font-family: var(--font-display);
+            font-size: clamp(2.4rem, 1.6rem + 2.8vw, 4.4rem);
+            font-weight: 800;
+            line-height: .95;
+            text-transform: uppercase;
+            letter-spacing: .02rem;
+        }
+    }
+
+    .welcome-intro__copy {
+        display: flex;
+        flex-direction: column;
+        gap: 1.1rem;
+        color: var(--note);
+        font-size: clamp(.95rem, .9rem + .2vw, 1.05rem);
+        line-height: 1.65;
+    }
+
+    @media (max-width: 820px) {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+/* La franja verde lima con las cifras de VYROX */
+.stats-band__head {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 1rem;
+    margin-bottom: 1.75rem;
+
+    h2 {
+        font-family: var(--font-display);
+        font-size: clamp(2rem, 1.5rem + 1.8vw, 3.1rem);
+        font-weight: 800;
+        text-transform: uppercase;
+        line-height: 1;
+    }
+
+    p {
+        font-size: .82rem;
+        font-weight: 600;
+        opacity: .8;
+    }
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1.25rem;
+    border-top: 1px solid rgba(16, 18, 20, .2);
+    padding-top: 1.5rem;
+
+    .stat-item {
+        display: flex;
+        flex-direction: column;
+        gap: .25rem;
+
+        dt {
+            font-family: var(--font-display);
+            font-size: clamp(2.8rem, 2rem + 2.5vw, 4.4rem);
+            font-weight: 800;
+            line-height: .95;
+        }
+
+        dd {
+            margin: 0;
+            font-size: .78rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: .08rem;
+        }
+    }
+
+    @media (max-width: 760px) {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Las tres cajitas numeradas (01, 02, 03) y los pasos para empezar */
+.pillar-card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 1.6rem;
+    display: flex;
+    flex-direction: column;
+    gap: .6rem;
+    transition: border-color .25s ease, transform .25s ease;
+
+    .pillar-card__index {
+        font-family: var(--font-display);
+        font-size: 1.5rem;
+        font-weight: 800;
+        color: var(--lime);
+    }
+
+    h3 {
+        font-family: var(--font-display);
+        font-size: 1.55rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: .03rem;
+    }
+
+    p {
+        font-size: .85rem;
+        color: var(--muted);
+    }
+
+    &:hover {
+        border-color: var(--lime);
+        transform: translateY(-3px);
+    }
+}
+
+/* Recuadro con la barra verde a la izquierda sobre seguridad */
+.safety-banner {
+    margin-top: 1.75rem;
+    padding: 1.6rem 2rem;
+    border: 1px solid var(--line);
+    border-left: 4px solid var(--lime);
+    border-radius: var(--radius);
+    background: var(--surface);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+
+    h3 {
+        font-family: var(--font-display);
+        font-size: 1.65rem;
+        font-weight: 800;
+        text-transform: uppercase;
+    }
+
+    p {
+        font-size: .86rem;
+        color: var(--note);
+        max-width: 56ch;
+    }
+}
+
+/* Carrusel de eventos: funciona solo con CSS usando botones de opción ocultos */
+.carousel {
+    --visible: 3;
+    --gap: clamp(1rem, 2vw, 1.5rem);
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.75rem;
+    padding-inline: 3.75rem;
+
+    @media (max-width: 960px) {
+        --visible: 2;
+        padding-inline: 3.25rem;
+    }
+
+    @media (max-width: 640px) {
+        --visible: 1;
+        padding-inline: 2.75rem;
+    }
+}
+
+.carousel__input {
+    display: none;
+}
+
+.carousel__viewport {
+    width: 100%;
+    overflow: hidden;
+}
+
+.carousel__track {
+    display: flex;
+    gap: var(--gap);
+    transition: transform .5s ease;
+
+    >.media-card {
+        flex: 0 0 calc((100% - (var(--visible) - 1) * var(--gap)) / var(--visible));
+    }
+}
+
+.carousel__arrow {
+    position: absolute;
+    top: calc(50% - 1.5rem);
+    transform: translateY(-50%);
+    width: 3rem;
+    height: 3rem;
+    border-radius: 50%;
+    border: 1px solid var(--line);
+    background: rgba(16, 18, 20, .92);
+    color: var(--lime);
+    font-size: 1.15rem;
+    line-height: 1;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    user-select: none;
+    z-index: 5;
+    transition: background-color .25s ease, color .25s ease, border-color .25s ease, transform .25s ease;
+
+    &:hover {
+        background: var(--lime);
+        color: var(--lime-dark);
+        border-color: var(--lime);
+        transform: translateY(-50%) scale(1.08);
+    }
+
+    @media (max-width: 640px) {
+        width: 2.35rem;
+        height: 2.35rem;
+        font-size: .95rem;
+    }
+}
+
+.carousel__arrow--prev {
+    left: 0;
+}
+
+.carousel__arrow--next {
+    right: 0;
+}
+
+.carousel__dots {
+    display: flex;
+    align-items: center;
+    gap: .75rem;
+
+    label {
+        width: .75rem;
+        height: .75rem;
+        border-radius: 50%;
+        background: var(--line);
+        cursor: pointer;
+        transition: background-color .25s ease, transform .25s ease;
+
+        &:hover {
+            background: var(--muted);
+        }
+    }
+}
+
+/* Desplaza las tarjetas hacia la izquierda según la opción marcada */
+#cal-s1:checked~.carousel__viewport .carousel__track {
+    transform: translateX(0);
+}
+
+#cal-s2:checked~.carousel__viewport .carousel__track {
+    transform: translateX(calc(-1 * (100% + var(--gap)) / var(--visible)));
+}
+
+#cal-s3:checked~.carousel__viewport .carousel__track {
+    transform: translateX(calc(-2 * (100% + var(--gap)) / var(--visible)));
+}
+
+/* Pinta de lima el puntito de la posición actual */
+#cal-s1:checked~.carousel__dots label[for="cal-s1"],
+#cal-s2:checked~.carousel__dots label[for="cal-s2"],
+#cal-s3:checked~.carousel__dots label[for="cal-s3"] {
+    background: var(--lime);
+    transform: scale(1.25);
+}
+
+/* Enseña solo las flechas que toca: al inicio la derecha, en medio las dos, al final la izquierda */
+#cal-s1:checked~.cal-n1 {
+    display: flex;
+}
+
+#cal-s2:checked~.cal-p2,
+#cal-s2:checked~.cal-n2 {
+    display: flex;
+}
+
+#cal-s3:checked~.cal-p3 {
+    display: flex;
+}

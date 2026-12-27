@@ -1,0 +1,215 @@
+/* Estilos de la página de contacto y preguntas frecuentes (contact.html) */
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr);
+    gap: clamp(2rem, 5vw, 4.5rem);
+    align-items: start;
+
+    @media (max-width: 900px) {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+.contact-details {
+    display: flex;
+    flex-direction: column;
+    border-top: 1px solid var(--line);
+    margin-top: 1.5rem;
+    font-style: normal;
+
+    .contact-detail {
+        display: grid;
+        grid-template-columns: 6.5rem minmax(0, 1fr);
+        gap: .75rem;
+        padding-block: 1rem;
+        border-bottom: 1px solid var(--line);
+
+        .contact-detail__label {
+            font-size: .65rem;
+            font-weight: 700;
+            letter-spacing: .12rem;
+            text-transform: uppercase;
+            color: var(--lime);
+        }
+
+        a {
+            color: var(--text);
+            text-decoration: none;
+            font-size: .9rem;
+
+            &:hover {
+                color: var(--lime);
+            }
+        }
+
+        p {
+            font-size: .9rem;
+            color: var(--note);
+        }
+    }
+}
+
+.social-list {
+    display: flex;
+    align-items: center;
+    gap: .6rem;
+    margin-top: 1.5rem;
+
+    a {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 2.5rem;
+        height: 2.5rem;
+        border-radius: 50%;
+        border: 1px solid var(--line);
+        color: var(--text);
+        text-decoration: none;
+        transition: background .25s ease, border-color .25s ease, transform .2s ease;
+
+        img {
+            width: 1.05rem;
+            height: 1.05rem;
+            display: block;
+            transition: filter .25s ease;
+        }
+
+        &:hover,
+        &:focus-visible {
+            background: var(--lime);
+            border-color: var(--lime);
+            transform: translateY(-2px);
+
+            /* Pone el icono en negro para que contraste sobre el fondo lima */
+            img {
+                filter: brightness(0);
+            }
+        }
+    }
+}
+
+.form-panel {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: clamp(1.5rem, 3vw, 2.25rem);
+
+    .form-panel__title {
+        font-family: var(--font-display);
+        font-size: 1.85rem;
+        font-weight: 800;
+        text-transform: uppercase;
+        margin-bottom: .35rem;
+    }
+
+    .form-panel__note {
+        font-size: .8rem;
+        color: var(--muted);
+        margin-bottom: 1.5rem;
+    }
+}
+
+.contact-form {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.2rem;
+
+    .form-field {
+        display: flex;
+        flex-direction: column;
+        gap: .4rem;
+
+        label {
+            font-size: .68rem;
+            font-weight: 700;
+            letter-spacing: .12rem;
+            text-transform: uppercase;
+            color: var(--note);
+
+            span {
+                color: var(--lime);
+            }
+        }
+
+        input,
+        select,
+        textarea {
+            width: 100%;
+            padding: .75rem .9rem;
+            border-radius: 6px;
+            border: 1px solid var(--line);
+            background: var(--bg);
+            color: var(--text);
+            font-size: .88rem;
+            transition: border-color .25s ease;
+
+            &:focus-visible {
+                outline: 0;
+                border-color: var(--lime);
+            }
+        }
+
+        textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+    }
+
+    .form-field--full {
+        grid-column: 1 / -1;
+    }
+
+    .form-check {
+        grid-column: 1 / -1;
+        display: flex;
+        align-items: flex-start;
+        gap: .65rem;
+        font-size: .78rem;
+        color: var(--muted);
+
+        input[type="checkbox"] {
+            width: 1rem;
+            height: 1rem;
+            margin-top: .2rem;
+            accent-color: var(--lime);
+            flex-shrink: 0;
+        }
+    }
+
+    .contact-form__submit {
+        grid-column: 1 / -1;
+        justify-self: start;
+    }
+
+    @media (max-width: 640px) {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+.faq-grid {
+    display: grid;
+    grid-template-columns: minmax(0, .75fr) minmax(0, 1.25fr);
+    gap: clamp(2rem, 5vw, 4rem);
+    align-items: start;
+
+    .faq-grid__intro {
+        h2 {
+            font-family: var(--font-display);
+            font-size: clamp(2rem, 1.4rem + 2vw, 3.2rem);
+            font-weight: 800;
+            text-transform: uppercase;
+            line-height: .95;
+            margin-block: .75rem;
+        }
+
+        p {
+            font-size: .86rem;
+            color: var(--muted);
+        }
+    }
+
+    @media (max-width: 860px) {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}

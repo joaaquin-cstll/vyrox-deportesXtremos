@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="description" content="VYROX Events: upcoming festivals, major competitions, spotlight athletes and the Hall of Fame.">
+    <title>Events — VYROX</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/events.css">
+    <script src="js/burguer.js" defer></script>
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to content</a>
+
+    <header class="site-header">
+        <div class="container header__inner">
+            <a href="index.html" class="brand" aria-label="VYROX - Home">
+                <svg class="brand__logo" viewBox="0 0 396 96" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <path d="M44 6L76 38H60.4L44 21.6L27.6 38H12L44 6Z" fill="white"/>
+                    <path d="M12 58H27.6L44 74.4L60.4 58H76L44 90L12 58Z" fill="white"/>
+                    <path d="M0 48L6 44.6H35L44 35.6L53 44.6H82L88 48L82 51.4H53L44 60.4L35 51.4H6L0 48Z" fill="#B4EF00"/>
+                    <path d="M116 22H127.6L140 58.4L152.4 22H164L145 74H135L116 22Z" fill="white"/>
+                    <path d="M170 22H182L194 42.4L206 22H218L199.4 53.6V74H188.6V53.6L170 22Z" fill="white"/>
+                    <path d="M228 22H263L272 31V45L263 54H238.8V74H228V22ZM238.8 31.6V44.4H258.6L261.6 41.4V34.6L258.6 31.6H238.8Z" fill-rule="evenodd" clip-rule="evenodd" fill="white"/>
+                    <path d="M250.8 57.2H262.6L273.2 74H261.4L250.8 57.2Z" fill="white"/>
+                    <path d="M293 22H321L330 31V65L321 74H293L284 65V31L293 22ZM299.2 31.6L294.8 36V60L299.2 64.4H314.8L319.2 60V36L314.8 31.6H299.2Z" fill-rule="evenodd" clip-rule="evenodd" fill="white"/>
+                    <path d="M340 22H351.6L388 74H376.4L340 22Z" fill="white"/>
+                    <path d="M376.4 22H388L372.8 43.72L367 35.42L376.4 22ZM355.2 52.28L361 60.58L351.6 74H340L355.2 52.28Z" fill="#B4EF00"/>
+                </svg>
+            </a>
+
+            <button class="menu-toggle" id="nav-icon" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open menu">
+                <span></span><span></span><span></span>
+            </button>
+
+            <nav class="primary-nav" id="primary-navigation" aria-label="Primary">
+                <ul class="primary-nav__list">
+                    <li><a href="index.html" class="nav-link" data-replace="HOME"><span>HOME</span></a></li>
+                    <li><a href="sports.html" class="nav-link" data-replace="SPORTS"><span>SPORTS</span></a></li>
+                    <li><a href="events.html" class="nav-link is-active" data-replace="EVENTS"><span>EVENTS</span></a></li>
+                    <li><a href="contact.html" class="nav-link" data-replace="CONTACT"><span>CONTACT</span></a></li>
+                </ul>
+                <a href="contact.html" class="btn btn--lime primary-nav__cta">
+                    Submit Event
+                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+                <p class="primary-nav__meta">Action Sports Editorial · Barcelona</p>
+            </nav>
+        </div>
+        <div class="scroll-progress" aria-hidden="true"></div>
+    </header>
+
+    <main id="main-content">
+        <!-- HERO -->
+        <section class="hero hero--split">
+            <div class="container hero__split-grid">
+                <div class="hero__inner">
+                    <p class="eyebrow"><span>Season</span> 2026 — 2027</p>
+                    <h1 class="hero__title">Don't just watch. Be <span class="accent">part of it.</span></h1>
+                    <p class="hero__lead">From alpine festivals to international championship stops, track the dates, athletes and defining moments that raise the bar.</p>
+                </div>
+
+                <article class="featured-card">
+                    <div class="featured-card__media">
+                        <img src="img/04_snowboarding/snowboarding-evento-destacado-laax.jpg" alt="Laax Open 2027 snowboarding featured event">
+                    </div>
+                    <div class="featured-card__body">
+                        <span class="tag">Featured Event · Jan 2027</span>
+                        <h2>Laax Open 2027</h2>
+                        <p>Crap Sogn Gion, Switzerland · Slopestyle &amp; Halfpipe World Cup stop.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- UPCOMING EVENTS ACCORDION (<details>) -->
+        <section class="section" id="upcoming" aria-labelledby="upcoming-title">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow"><span>01</span> Calendar</p>
+                    <h2 class="section-title" id="upcoming-title">Upcoming events.</h2>
+                </div>
+
+                <div class="accordion-list">
+                    <details class="accordion-item" name="events-accordion" open>
+                        <summary>
+                            <span class="accordion-item__date">Aug 2026</span>
+                            <span class="accordion-item__title">
+                                Swiss Highline Championships
+                                <span class="accordion-item__sub">Lauterbrunnen Valley, Switzerland</span>
+                            </span>
+                            <span class="tag">Highlining</span>
+                        </summary>
+                        <div class="accordion-item__body">
+                            <div class="event-detail">
+                                <div class="event-detail__info">
+                                    <p>A four-day gathering uniting longline and freestyle highliners with safety rigging clinics for visiting athletes.</p>
+                                    <dl class="event-meta-grid">
+                                        <div><dt>Official Dates</dt><dd>20 — 23 Aug 2026</dd></div>
+                                        <div><dt>Venue</dt><dd>Bernese Oberland</dd></div>
+                                        <div><dt>Format</dt><dd>Freestyle &amp; Longline</dd></div>
+                                        <div><dt>Spectator Access</dt><dd>Open cliffside overlooks</dd></div>
+                                    </dl>
+                                    <a class="text-link" href="https://www.openstreetmap.org/?mlat=46.5950&amp;mlon=7.9075#map=13/46.5950/7.9075" target="_blank" rel="noopener noreferrer">
+                                        Open larger map
+                                        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                    </a>
+                                </div>
+                                <figure class="event-map">
+                                    <iframe
+                                        title="Map showing Lauterbrunnen Valley, Switzerland"
+                                        loading="lazy"
+                                        src="https://www.openstreetmap.org/export/embed.html?bbox=7.8475%2C46.5600%2C7.9675%2C46.6300&amp;layer=mapnik&amp;marker=46.5950%2C7.9075">
+                                    </iframe>
+                                    <figcaption>Lauterbrunnen · 46.5950° N, 7.9075° E</figcaption>
+                                </figure>
+                            </div>
+                        </div>
+                    </details>
+
+                    <details class="accordion-item" name="events-accordion">
+                        <summary>
+                            <span class="accordion-item__date">Sep 2026</span>
+                            <span class="accordion-item__title">
+                                Dolomites Highline Meeting
+                                <span class="accordion-item__sub">Monte Piana, Italy</span>
+                            </span>
+                            <span class="tag">Highlining</span>
+                        </summary>
+                        <div class="accordion-item__body">
+                            <div class="event-detail">
+                                <div class="event-detail__info">
+                                    <p>One of Europe's best-known community highline festivals set atop historic alpine plateaus with hammock lines and sunset sessions.</p>
+                                    <dl class="event-meta-grid">
+                                        <div><dt>Official Dates</dt><dd>04 — 08 Sep 2026</dd></div>
+                                        <div><dt>Venue</dt><dd>Monte Piana, Dolomites</dd></div>
+                                        <div><dt>Format</dt><dd>Festival &amp; Open Rig</dd></div>
+                                        <div><dt>Spectator Access</dt><dd>Hiking trail access</dd></div>
+                                    </dl>
+                                    <a class="text-link" href="https://www.openstreetmap.org/?mlat=46.6153&amp;mlon=12.2458#map=13/46.6153/12.2458" target="_blank" rel="noopener noreferrer">
+                                        Open larger map
+                                        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                    </a>
+                                </div>
+                                <figure class="event-map">
+                                    <iframe
+                                        title="Map showing Monte Piana, Dolomites, Italy"
+                                        loading="lazy"
+                                        src="https://www.openstreetmap.org/export/embed.html?bbox=12.1858%2C46.5803%2C12.3058%2C46.6503&amp;layer=mapnik&amp;marker=46.6153%2C12.2458">
+                                    </iframe>
+                                    <figcaption>Monte Piana · 46.6153° N, 12.2458° E</figcaption>
+                                </figure>
+                            </div>
+                        </div>
+                    </details>
+
+                    <details class="accordion-item" name="events-accordion">
+                        <summary>
+                            <span class="accordion-item__date">Jan 2027</span>
+                            <span class="accordion-item__title">
+                                Laax Open 2027
+                                <span class="accordion-item__sub">Laax, Switzerland</span>
+                            </span>
+                            <span class="tag">Snowboarding</span>
+                        </summary>
+                        <div class="accordion-item__body">
+                            <div class="event-detail">
+                                <div class="event-detail__info">
+                                    <p>Europe's premier freestyle snowboarding event combining World Cup slopestyle and night superpipe finals under lights.</p>
+                                    <dl class="event-meta-grid">
+                                        <div><dt>Official Dates</dt><dd>12 — 17 Jan 2027</dd></div>
+                                        <div><dt>Venue</dt><dd>Crap Sogn Gion, Laax</dd></div>
+                                        <div><dt>Format</dt><dd>Slopestyle &amp; Halfpipe</dd></div>
+                                        <div><dt>Spectator Access</dt><dd>Free mountain viewing</dd></div>
+                                    </dl>
+                                    <a class="text-link" href="https://www.openstreetmap.org/?mlat=46.8361&amp;mlon=9.2153#map=13/46.8361/9.2153" target="_blank" rel="noopener noreferrer">
+                                        Open larger map
+                                        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                    </a>
+                                </div>
+                                <figure class="event-map">
+                                    <iframe
+                                        title="Map showing Crap Sogn Gion, Laax, Switzerland"
+                                        loading="lazy"
+                                        src="https://www.openstreetmap.org/export/embed.html?bbox=9.1553%2C46.8011%2C9.2753%2C46.8711&amp;layer=mapnik&amp;marker=46.8361%2C9.2153">
+                                    </iframe>
+                                    <figcaption>Crap Sogn Gion · 46.8361° N, 9.2153° E</figcaption>
+                                </figure>
+                            </div>
+                        </div>
+                    </details>
+
+                    <details class="accordion-item" name="events-accordion">
+                        <summary>
+                            <span class="accordion-item__date">Feb 2027</span>
+                            <span class="accordion-item__title">
+                                Pyrenees Ride Weekend
+                                <span class="accordion-item__sub">Baqueira-Beret, Spain</span>
+                            </span>
+                            <span class="tag">Snowboarding</span>
+                        </summary>
+                        <div class="accordion-item__body">
+                            <div class="event-detail">
+                                <div class="event-detail__info">
+                                    <p>Community carving sessions, snowpark progression jams and avalanche-safety workshops across the Spanish Pyrenees.</p>
+                                    <dl class="event-meta-grid">
+                                        <div><dt>Official Dates</dt><dd>19 — 21 Feb 2027</dd></div>
+                                        <div><dt>Venue</dt><dd>Baqueira-Beret Resort</dd></div>
+                                        <div><dt>Format</dt><dd>Community Jam</dd></div>
+                                        <div><dt>Spectator Access</dt><dd>Resort lift pass</dd></div>
+                                    </dl>
+                                    <a class="text-link" href="https://www.openstreetmap.org/?mlat=42.6992&amp;mlon=0.9467#map=13/42.6992/0.9467" target="_blank" rel="noopener noreferrer">
+                                        Open larger map
+                                        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                    </a>
+                                </div>
+                                <figure class="event-map">
+                                    <iframe
+                                        title="Map showing Baqueira-Beret Resort, Pyrenees, Spain"
+                                        loading="lazy"
+                                        src="https://www.openstreetmap.org/export/embed.html?bbox=0.8867%2C42.6642%2C1.0067%2C42.7342&amp;layer=mapnik&amp;marker=42.6992%2C0.9467">
+                                    </iframe>
+                                    <figcaption>Baqueira-Beret · 42.6992° N, 0.9467° E</figcaption>
+                                </figure>
+                            </div>
+                        </div>
+                    </details>
+
+                    <details class="accordion-item" name="events-accordion">
+                        <summary>
+                            <span class="accordion-item__date">Mar 2027</span>
+                            <span class="accordion-item__title">
+                                Empuriabrava Easter Boogie
+                                <span class="accordion-item__sub">Costa Brava, Spain</span>
+                            </span>
+                            <span class="tag">Skydiving</span>
+                        </summary>
+                        <div class="accordion-item__body">
+                            <div class="event-detail">
+                                <div class="event-detail__info">
+                                    <p>Multi-aircraft skydiving boogie hosting formation skydiving, freefly camps and sunset coastal jumps.</p>
+                                    <dl class="event-meta-grid">
+                                        <div><dt>Official Dates</dt><dd>24 — 28 Mar 2027</dd></div>
+                                        <div><dt>Venue</dt><dd>Skydive Empuriabrava</dd></div>
+                                        <div><dt>Format</dt><dd>Formation &amp; Freefly</dd></div>
+                                        <div><dt>Spectator Access</dt><dd>Free dropzone terrace</dd></div>
+                                    </dl>
+                                    <a class="text-link" href="https://www.openstreetmap.org/?mlat=42.2592&amp;mlon=3.1094#map=13/42.2592/3.1094" target="_blank" rel="noopener noreferrer">
+                                        Open larger map
+                                        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                    </a>
+                                </div>
+                                <figure class="event-map">
+                                    <iframe
+                                        title="Map showing Skydive Empuriabrava, Costa Brava, Spain"
+                                        loading="lazy"
+                                        src="https://www.openstreetmap.org/export/embed.html?bbox=3.0494%2C42.2242%2C3.1694%2C42.2942&amp;layer=mapnik&amp;marker=42.2592%2C3.1094">
+                                    </iframe>
+                                    <figcaption>Skydive Empuriabrava · 42.2592° N, 3.1094° E</figcaption>
+                                </figure>
+                            </div>
+                        </div>
+                    </details>
+
+                    <details class="accordion-item" name="events-accordion">
+                        <summary>
+                            <span class="accordion-item__date">May 2027</span>
+                            <span class="accordion-item__title">
+                                Algarve Coastal Canopy Week
+                                <span class="accordion-item__sub">Portimão, Portugal</span>
+                            </span>
+                            <span class="tag">Skydiving</span>
+                        </summary>
+                        <div class="accordion-item__body">
+                            <div class="event-detail">
+                                <div class="event-detail__info">
+                                    <p>Beachside canopy piloting progression and high-altitude coastal exits above southern Portugal.</p>
+                                    <dl class="event-meta-grid">
+                                        <div><dt>Official Dates</dt><dd>11 — 16 May 2027</dd></div>
+                                        <div><dt>Venue</dt><dd>Skydive Algarve</dd></div>
+                                        <div><dt>Format</dt><dd>Canopy &amp; Angles</dd></div>
+                                        <div><dt>Spectator Access</dt><dd>Beach landing zone</dd></div>
+                                    </dl>
+                                    <a class="text-link" href="https://www.openstreetmap.org/?mlat=37.1475&amp;mlon=-8.5806#map=13/37.1475/-8.5806" target="_blank" rel="noopener noreferrer">
+                                        Open larger map
+                                        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                    </a>
+                                </div>
+                                <figure class="event-map">
+                                    <iframe
+                                        title="Map showing Skydive Algarve, Portimão, Portugal"
+                                        loading="lazy"
+                                        src="https://www.openstreetmap.org/export/embed.html?bbox=-8.6406%2C37.1125%2C-8.5206%2C37.1825&amp;layer=mapnik&amp;marker=37.1475%2C-8.5806">
+                                    </iframe>
+                                    <figcaption>Skydive Algarve · 37.1475° N, 8.5806° W</figcaption>
+                                </figure>
+                            </div>
+                        </div>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <!-- MAJOR COMPETITIONS -->
+        <section class="section section--surface" id="competitions" aria-labelledby="competitions-title">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow"><span>02</span> Benchmarks</p>
+                    <h2 class="section-title" id="competitions-title">Where the standard is set.</h2>
+                </div>
+
+                <div class="comp-columns">
+                    <div class="comp-col">
+                        <h3 class="comp-col__heading">Highlining</h3>
+                        <article class="comp-entry">
+                            <span class="comp-entry__meta">Annual · Global Circuit</span>
+                            <h4>ISA Freestyle World Cup</h4>
+                            <p>Judged aerial tricks, dynamic bounces and fluid control on high-tension lines.</p>
+                        </article>
+                        <article class="comp-entry">
+                            <span class="comp-entry__meta">Switzerland · Alpine Stage</span>
+                            <h4>Highline Extreme Moleson</h4>
+                            <p>Speedline and freestyle formats rigged between steep limestone peaks.</p>
+                        </article>
+                    </div>
+
+                    <div class="comp-col">
+                        <h3 class="comp-col__heading">Snowboarding</h3>
+                        <article class="comp-entry">
+                            <span class="comp-entry__meta">USA · SuperPipe &amp; Slopestyle</span>
+                            <h4>X Games Aspen</h4>
+                            <p>Invitation-only showcase where the biggest tricks in freestyle riding debut.</p>
+                        </article>
+                        <article class="comp-entry">
+                            <span class="comp-entry__meta">Backcountry · Global Stops</span>
+                            <h4>Natural Selection Tour</h4>
+                            <p>Head-to-head freeriding on steep natural terrain shaped by winter storms.</p>
+                        </article>
+                    </div>
+
+                    <div class="comp-col">
+                        <h3 class="comp-col__heading">Skydiving</h3>
+                        <article class="comp-entry">
+                            <span class="comp-entry__meta">Biennial · International</span>
+                            <h4>FAI World Skydiving Championships</h4>
+                            <p>Official world titles across formation skydiving, artistic freefly and canopy piloting.</p>
+                        </article>
+                        <article class="comp-entry">
+                            <span class="comp-entry__meta">UAE · Precision &amp; Speed</span>
+                            <h4>Dubai International Parachuting</h4>
+                            <p>Elite international field competing in canopy accuracy and speed skydiving.</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ATHLETE SPOTLIGHT -->
+        <section class="section" id="spotlight" aria-labelledby="spotlight-title">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow"><span>03</span> Spotlight</p>
+                    <h2 class="section-title" id="spotlight-title">Athletes who raise the bar.</h2>
+                </div>
+
+                <div class="spotlight-list">
+                    <!-- Highlining Row -->
+                    <div class="spotlight-row">
+                        <div class="spotlight-row__intro">
+                            <h3>Highlining</h3>
+                            <p>Calm focus, technical rigging and long-distance balance high above alpine gorges and landmarks.</p>
+                        </div>
+
+                        <div class="spotlight-row__cards">
+                            <article class="athlete-card">
+                                <div class="athlete-card__media">
+                                    <img src="img/03_highlining/highlining-atleta-nathan-paulin.jpg" alt="Portrait of highliner Nathan Paulin" loading="lazy" decoding="async">
+                                </div>
+                                <div class="athlete-card__body">
+                                    <h4>Nathan Paulin</h4>
+                                    <span class="athlete-card__meta">France · World Record Highliner</span>
+                                    <p>Record-breaking urban and mountain highliner known for iconic crossings over landmarks.</p>
+                                </div>
+                            </article>
+
+                            <article class="athlete-card">
+                                <div class="athlete-card__media">
+                                    <img src="img/03_highlining/highlining-atleta-friedi-kuhne.jpg" alt="Portrait of highliner Friedi Kühne" loading="lazy" decoding="async">
+                                </div>
+                                <div class="athlete-card__body">
+                                    <h4>Friedi Kühne</h4>
+                                    <span class="athlete-card__meta">Germany · Free-Solo Pioneer</span>
+                                    <p>Free-solo and longline pioneer celebrated for calm focus under extreme exposure.</p>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+
+                    <!-- Snowboarding Row -->
+                    <div class="spotlight-row">
+                        <div class="spotlight-row__intro">
+                            <h3>Snowboarding</h3>
+                            <p>Amplitude, progression and fearless line choice across Olympic superpipes and winter peaks.</p>
+                        </div>
+
+                        <div class="spotlight-row__cards">
+                            <article class="athlete-card">
+                                <div class="athlete-card__media">
+                                    <img src="img/04_snowboarding/snowboarding-atleta-chloe-kim.jpg" alt="Portrait of snowboarder Chloe Kim" loading="lazy" decoding="async">
+                                </div>
+                                <div class="athlete-card__body">
+                                    <h4>Chloe Kim</h4>
+                                    <span class="athlete-card__meta">USA · Olympic Champion</span>
+                                    <p>Two-time Olympic halfpipe champion raising the bar for amplitude and consistency.</p>
+                                </div>
+                            </article>
+
+                            <article class="athlete-card">
+                                <div class="athlete-card__media">
+                                    <img src="img/04_snowboarding/snowboarding-atleta-ayumu-hirano.jpg" alt="Portrait of snowboarder Ayumu Hirano" loading="lazy" decoding="async">
+                                </div>
+                                <div class="athlete-card__body">
+                                    <h4>Ayumu Hirano</h4>
+                                    <span class="athlete-card__meta">Japan · Olympic Gold Medalist</span>
+                                    <p>Olympic gold medalist famous for landing the first triple cork in Olympic halfpipe history.</p>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+
+                    <!-- Skydiving Row -->
+                    <div class="spotlight-row">
+                        <div class="spotlight-row__intro">
+                            <h3>Skydiving</h3>
+                            <p>Aerial precision, wingsuit control and decades of experience pushing human flight safely forward.</p>
+                        </div>
+
+                        <div class="spotlight-row__cards">
+                            <article class="athlete-card">
+                                <div class="athlete-card__media">
+                                    <img src="img/05_skydiving/skydiving-atleta-roberta-mancino.jpg" alt="Portrait of skydiver Roberta Mancino" loading="lazy" decoding="async">
+                                </div>
+                                <div class="athlete-card__body">
+                                    <h4>Roberta Mancino</h4>
+                                    <span class="athlete-card__meta">Italy · Wingsuit &amp; Freefly</span>
+                                    <p>International skydiver and wingsuit flyer with thousands of jumps across dramatic locations.</p>
+                                </div>
+                            </article>
+
+                            <article class="athlete-card">
+                                <div class="athlete-card__media">
+                                    <img src="img/05_skydiving/skydiving-atleta-luke-aikins.jpg" alt="Portrait of skydiver Luke Aikins" loading="lazy" decoding="async">
+                                </div>
+                                <div class="athlete-card__body">
+                                    <h4>Luke Aikins</h4>
+                                    <span class="athlete-card__meta">USA · World Record Skydiver</span>
+                                    <p>Safety consultant and world-record skydiver known for precision aerial navigation.</p>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- HALL OF FAME -->
+        <section class="section section--surface" id="hall-of-fame" aria-labelledby="hof-title">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow"><span>04</span> Legacy</p>
+                    <h2 class="section-title" id="hof-title">Hall of Fame.</h2>
+                </div>
+
+                <div class="hof-list">
+                    <article class="hof-row">
+                        <div class="hof-row__media">
+                            <img src="img/03_highlining/highlining-hall-of-fame-dean-potter.jpg" alt="Dean Potter highlining legend" loading="lazy" decoding="async">
+                        </div>
+                        <div class="hof-row__body">
+                            <div class="hof-row__header">
+                                <span class="hof-row__year">2008</span>
+                                <span class="hof-row__discipline">Highlining · Legacy</span>
+                            </div>
+                            <h3>Dean Potter</h3>
+                            <p>Visionary climber and highliner whose fearless lines in Yosemite transformed modern vertical culture, blending alpine minimalism with unprecedented exposure.</p>
+                            <dl class="hof-row__stats">
+                                <div><dt>Discipline</dt><dd>Highlining</dd></div>
+                                <div><dt>Landmark</dt><dd>Yosemite Valley</dd></div>
+                            </dl>
+                        </div>
+                    </article>
+
+                    <article class="hof-row hof-row--reverse">
+                        <div class="hof-row__media">
+                            <img src="img/05_skydiving/skydiving-hall-of-fame-felix-baumgartner.jpg" alt="Felix Baumgartner stratosphere jump" loading="lazy" decoding="async">
+                        </div>
+                        <div class="hof-row__body">
+                            <div class="hof-row__header">
+                                <span class="hof-row__year">2012</span>
+                                <span class="hof-row__discipline">Skydiving · Stratosphere</span>
+                            </div>
+                            <h3>Felix Baumgartner</h3>
+                            <p>Broke the sound barrier in freefall from 39 km above Earth during the historic Red Bull Stratos jump, setting global benchmarks for high-altitude flight and safety engineering.</p>
+                            <dl class="hof-row__stats">
+                                <div><dt>Altitude</dt><dd>38,969 m</dd></div>
+                                <div><dt>Top Speed</dt><dd>1,357.6 km/h</dd></div>
+                            </dl>
+                        </div>
+                    </article>
+
+                    <article class="hof-row">
+                        <div class="hof-row__media">
+                            <img src="img/04_snowboarding/snowboarding-hall-of-fame-shaun-white.jpg" alt="Shaun White snowboarding legend" loading="lazy" decoding="async">
+                        </div>
+                        <div class="hof-row__body">
+                            <div class="hof-row__header">
+                                <span class="hof-row__year">2018</span>
+                                <span class="hof-row__discipline">Snowboarding · Halfpipe</span>
+                            </div>
+                            <h3>Shaun White</h3>
+                            <p>Claimed his third Olympic halfpipe gold medal in PyeongChang with a flawless final run that defined an entire era of competitive freestyle snowboarding.</p>
+                            <dl class="hof-row__stats">
+                                <div><dt>Olympic Golds</dt><dd>3 Titles</dd></div>
+                                <div><dt>Final Run</dt><dd>97.75 pts</dd></div>
+                            </dl>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- LIME CTA BAND -->
+        <section class="lime-band">
+            <div class="container cta-band__inner">
+                <div>
+                    <h2>Got an event? Let's talk.</h2>
+                    <p>Organizing a festival, workshop or competition? Share the details with our editorial team.</p>
+                </div>
+                <a href="contact.html" class="btn btn--dark">
+                    Contact Us
+                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div>
+                    <svg class="footer__logo" viewBox="0 0 396 96" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="VYROX">
+                        <path d="M44 6L76 38H60.4L44 21.6L27.6 38H12L44 6Z" fill="white"/>
+                        <path d="M12 58H27.6L44 74.4L60.4 58H76L44 90L12 58Z" fill="white"/>
+                        <path d="M0 48L6 44.6H35L44 35.6L53 44.6H82L88 48L82 51.4H53L44 60.4L35 51.4H6L0 48Z" fill="#B4EF00"/>
+                        <path d="M116 22H127.6L140 58.4L152.4 22H164L145 74H135L116 22Z" fill="white"/>
+                        <path d="M170 22H182L194 42.4L206 22H218L199.4 53.6V74H188.6V53.6L170 22Z" fill="white"/>
+                        <path d="M228 22H263L272 31V45L263 54H238.8V74H228V22ZM238.8 31.6V44.4H258.6L261.6 41.4V34.6L258.6 31.6H238.8Z" fill-rule="evenodd" clip-rule="evenodd" fill="white"/>
+                        <path d="M250.8 57.2H262.6L273.2 74H261.4L250.8 57.2Z" fill="white"/>
+                        <path d="M293 22H321L330 31V65L321 74H293L284 65V31L293 22ZM299.2 31.6L294.8 36V60L299.2 64.4H314.8L319.2 60V36L314.8 31.6H299.2Z" fill-rule="evenodd" clip-rule="evenodd" fill="white"/>
+                        <path d="M340 22H351.6L388 74H376.4L340 22Z" fill="white"/>
+                        <path d="M376.4 22H388L372.8 43.72L367 35.42L376.4 22ZM355.2 52.28L361 60.58L351.6 74H340L355.2 52.28Z" fill="#B4EF00"/>
+                    </svg>
+                    <p class="footer__desc">Independent editorial guide to Highlining, Snowboarding and Skydiving across Europe and the world.</p>
+                </div>
+
+                <div class="footer__col">
+                    <h3>Explore</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="sports.html">Sports</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer__col">
+                    <h3>Disciplines</h3>
+                    <ul>
+                        <li><a href="sports.html#highlining">Highlining</a></li>
+                        <li><a href="sports.html#snowboarding">Snowboarding</a></li>
+                        <li><a href="sports.html#skydiving">Skydiving</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer__col">
+                    <h3>Editorial</h3>
+                    <ul>
+                        <li><a href="events.html#upcoming">Upcoming Events</a></li>
+                        <li><a href="events.html#competitions">Major Competitions</a></li>
+                        <li><a href="events.html#spotlight">Athlete Spotlight</a></li>
+                        <li><a href="events.html#hall-of-fame">Hall of Fame</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer__col">
+                    <h3>Follow &amp; Contact</h3>
+                    <div class="footer__social">
+                        <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                            <img src="img/06_social/instagram.svg" alt="Instagram">
+                        </a>
+                        <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+                            <img src="img/06_social/youtube.svg" alt="YouTube">
+                        </a>
+                        <a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
+                            <img src="img/06_social/tiktok.svg" alt="TikTok">
+                        </a>
+                    </div>
+                    <a class="footer__email" href="mailto:editorial@vyrox.sports">editorial@vyrox.sports</a>
+                    <p class="footer__tagline">Action sports. One community.</p>
+                </div>
+            </div>
+
+            <div class="footer__bottom">
+                <p>© 2026 VYROX · Action Sports Editorial Guide. All rights reserved.</p>
+                <p class="footer__legal">
+                    <a href="contact.html#faq">Privacy Policy</a>
+                    <span aria-hidden="true">·</span>
+                    <a href="contact.html#faq">Terms of Use</a>
+                    <span aria-hidden="true">·</span>
+                    <a href="contact.html#faq">Safety Guidelines</a>
+                    <span aria-hidden="true">·</span>
+                    <span>Beyond the limits.</span>
+                </p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

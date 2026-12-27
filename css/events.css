@@ -1,0 +1,407 @@
+/* Estilos de la página de eventos (events.html) */
+
+/* Recuadro del evento destacado que sale a la derecha en la portada */
+.featured-card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    overflow: hidden;
+
+    .featured-card__media {
+        aspect-ratio: 16 / 9;
+        overflow: hidden;
+
+        img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform .5s ease;
+        }
+    }
+
+    .featured-card__body {
+        padding: 1.25rem;
+        display: flex;
+        flex-direction: column;
+        gap: .5rem;
+
+        h2 {
+            font-family: var(--font-display);
+            font-size: 1.85rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            line-height: 1;
+        }
+
+        p {
+            font-size: .82rem;
+            color: var(--muted);
+        }
+    }
+
+    &:hover .featured-card__media img {
+        transform: scale(1.05);
+    }
+}
+
+/* Interior de cada evento desplegado: datos a la izquierda y mapa a la derecha */
+.event-detail {
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr);
+    gap: 1.5rem;
+    align-items: stretch;
+
+    @media (max-width: 820px) {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+.event-detail__info {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+
+    .event-meta-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        margin-top: 0;
+
+        @media (max-width: 480px) {
+            grid-template-columns: minmax(0, 1fr);
+        }
+    }
+
+    .text-link {
+        margin-top: auto;
+    }
+}
+
+/* Recuadro del mapa oscurecido para que pegue con el fondo de la web */
+.event-map {
+    display: flex;
+    flex-direction: column;
+    border-radius: var(--radius);
+    border: 1px solid var(--line);
+    background: var(--surface);
+    overflow: hidden;
+    min-height: 240px;
+
+    iframe {
+        width: 100%;
+        flex: 1;
+        min-height: 210px;
+        border: 0;
+        display: block;
+        /* Invierte los colores del mapa claro para dejarlo en modo oscuro */
+        filter: invert(94%) hue-rotate(180deg) brightness(90%) contrast(95%) saturate(65%);
+    }
+
+    figcaption {
+        padding: .55rem .85rem;
+        font-size: .68rem;
+        font-weight: 600;
+        letter-spacing: .08rem;
+        text-transform: uppercase;
+        color: var(--muted);
+        background: var(--surface);
+        border-top: 1px solid var(--line);
+    }
+}
+
+.accordion-item[open] .event-map {
+    border-color: var(--lime);
+}
+
+/* Tres columnas de competiciones, una por deporte */
+.comp-columns {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: clamp(1.75rem, 3vw, 2.75rem);
+
+    @media (max-width: 900px) {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    @media (max-width: 640px) {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+.comp-col {
+    display: flex;
+    flex-direction: column;
+
+    .comp-col__heading {
+        font-family: var(--font-display);
+        font-size: 1.5rem;
+        font-weight: 800;
+        text-transform: uppercase;
+        letter-spacing: .04rem;
+        color: var(--text);
+        padding-bottom: .75rem;
+        border-bottom: 2px solid var(--lime);
+    }
+}
+
+.comp-entry {
+    display: flex;
+    flex-direction: column;
+    gap: .35rem;
+    padding-block: 1.35rem;
+    border-bottom: 1px solid var(--line);
+
+    .comp-entry__meta {
+        font-size: .68rem;
+        font-weight: 700;
+        letter-spacing: .1rem;
+        text-transform: uppercase;
+        color: var(--lime);
+    }
+
+    h4 {
+        font-family: var(--font-display);
+        font-size: 1.4rem;
+        font-weight: 800;
+        text-transform: uppercase;
+        line-height: 1.05;
+    }
+
+    p {
+        font-size: .84rem;
+        color: var(--muted);
+    }
+}
+
+/* Una fila por deporte con el título a la izquierda y dos atletas a la derecha */
+.spotlight-list {
+    display: flex;
+    flex-direction: column;
+    border-top: 1px solid var(--line);
+}
+
+.spotlight-row {
+    display: grid;
+    grid-template-columns: minmax(0, .75fr) minmax(0, 1.5fr);
+    gap: clamp(1.5rem, 3.5vw, 3.5rem);
+    align-items: start;
+    padding-block: clamp(2rem, 4vw, 3rem);
+    border-bottom: 1px solid var(--line);
+
+    .spotlight-row__intro {
+        h3 {
+            font-family: var(--font-display);
+            font-size: clamp(1.85rem, 1.3rem + 1.4vw, 2.5rem);
+            font-weight: 800;
+            text-transform: uppercase;
+            line-height: 1;
+            color: var(--lime);
+            margin-bottom: .65rem;
+        }
+
+        p {
+            font-size: .88rem;
+            color: var(--muted);
+            max-width: 30ch;
+        }
+    }
+
+    .spotlight-row__cards {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: clamp(1rem, 2.2vw, 1.75rem);
+
+        @media (max-width: 560px) {
+            grid-template-columns: minmax(0, 1fr);
+        }
+    }
+
+    @media (max-width: 860px) {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+.athlete-card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: border-color .25s ease, transform .25s ease;
+
+    .athlete-card__media {
+        aspect-ratio: 4 / 3;
+        overflow: hidden;
+        background: var(--surface-2);
+
+        img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center top;
+            transition: transform .45s ease;
+        }
+    }
+
+    .athlete-card__body {
+        padding: 1.25rem;
+        display: flex;
+        flex-direction: column;
+        gap: .35rem;
+
+        h4 {
+            font-family: var(--font-display);
+            font-size: 1.6rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            line-height: 1.05;
+        }
+
+        .athlete-card__meta {
+            font-size: .68rem;
+            font-weight: 700;
+            letter-spacing: .1rem;
+            text-transform: uppercase;
+            color: var(--lime);
+            margin-bottom: .25rem;
+        }
+
+        p {
+            font-size: .84rem;
+            color: var(--muted);
+        }
+    }
+
+    &:hover {
+        border-color: var(--lime);
+        transform: translateY(-3px);
+
+        .athlete-card__media img {
+            transform: scale(1.05);
+        }
+    }
+}
+
+/* Leyendas del deporte: cada fila cambia la foto de lado (izquierda / derecha) */
+.hof-list {
+    display: flex;
+    flex-direction: column;
+    border-top: 1px solid var(--line);
+}
+
+.hof-row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(1.75rem, 4vw, 4rem);
+    align-items: center;
+    padding-block: clamp(2rem, 4.5vw, 3.5rem);
+    border-bottom: 1px solid var(--line);
+
+    .hof-row__media {
+        aspect-ratio: 16 / 10;
+        overflow: hidden;
+        border-radius: var(--radius);
+        border: 1px solid var(--line);
+        background: var(--surface);
+
+        img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center top;
+            transition: transform .5s ease;
+        }
+    }
+
+    .hof-row__body {
+        display: flex;
+        flex-direction: column;
+        gap: .9rem;
+
+        .hof-row__header {
+            display: flex;
+            align-items: baseline;
+            gap: 1rem;
+        }
+
+        .hof-row__year {
+            font-family: var(--font-display);
+            font-size: clamp(2.6rem, 2rem + 2vw, 3.8rem);
+            font-weight: 800;
+            line-height: .9;
+            color: var(--lime);
+        }
+
+        .hof-row__discipline {
+            font-size: .72rem;
+            font-weight: 700;
+            letter-spacing: .12rem;
+            text-transform: uppercase;
+            color: var(--muted);
+        }
+
+        h3 {
+            font-family: var(--font-display);
+            font-size: clamp(2rem, 1.5rem + 1.6vw, 3rem);
+            font-weight: 800;
+            text-transform: uppercase;
+            line-height: .95;
+        }
+
+        p {
+            font-size: .92rem;
+            color: var(--note);
+            max-width: 48ch;
+        }
+
+        .hof-row__stats {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            margin-top: .5rem;
+            padding-top: 1rem;
+            border-top: 1px solid var(--line);
+
+            dt {
+                font-size: .64rem;
+                font-weight: 700;
+                letter-spacing: .12rem;
+                text-transform: uppercase;
+                color: var(--muted);
+                margin-bottom: .15rem;
+            }
+
+            dd {
+                margin: 0;
+                font-family: var(--font-display);
+                font-size: 1.35rem;
+                font-weight: 800;
+                color: var(--text);
+            }
+        }
+    }
+
+    &:hover .hof-row__media img {
+        transform: scale(1.04);
+    }
+
+    &.hof-row--reverse {
+        .hof-row__media {
+            order: 2;
+        }
+
+        .hof-row__body {
+            order: 1;
+        }
+    }
+
+    @media (max-width: 820px) {
+        grid-template-columns: minmax(0, 1fr);
+
+        &.hof-row--reverse {
+            .hof-row__media,
+            .hof-row__body {
+                order: initial;
+            }
+        }
+    }
+}
