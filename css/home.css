@@ -1,5 +1,3 @@
-/* Solo para la página de inicio (index.html) */
-
 /* La portada ocupa toda la pantalla menos lo que mide el menú de arriba */
 .hero--home {
     min-height: calc(100vh - 4.7rem);

@@ -1,5 +1,3 @@
-/* Estilos generales compartidos por todas las páginas de VYROX */
-
 /* Fuentes de Google (títulos y texto normal) */
 @import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap');
 
@@ -559,7 +557,7 @@ body.menu-open {
         height: 100vh;
         height: 100dvh;
         margin: 0;
-        padding: clamp(5.5rem, 13vh, 7.5rem) var(--gutter) calc(2rem + env(safe-area-inset-bottom, 0px));
+        padding: clamp(5.5rem, 13vh, 7.5rem) var(--gutter) 2rem;
         overflow-y: auto;
         scroll-behavior: contain;
         background: var(--bg);
@@ -829,7 +827,7 @@ body.menu-open {
     }
 }
 
-/* Desplegables (eventos y preguntas frecuentes). Solo HTML y CSS, sin JS */
+/* Desplegables (eventos y preguntas frecuentes)*/
 
 .accordion-list {
     border-top: 1px solid var(--line);
